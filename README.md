@@ -45,6 +45,7 @@ The API runs at `http://localhost:8080`. Tests do not need a database.
 | DELETE | /api/employees/{id} | Delete | 204 |
 | GET | /api/employees/search?name= | Partial, case-insensitive name search | 200 |
 | GET | /api/employees/department/{department} | Filter by department | 200 |
+| GET | /actuator/health | Checks health | 200
 
 List endpoints accept `page` (from 0), `size` (default 10, max 100) and `sort`, for example `sort=salary,desc`.
 Sortable fields: id, name, email, department, designation, salary, joiningDate, status.
