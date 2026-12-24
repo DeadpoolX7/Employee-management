@@ -1,0 +1,18 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: employee-management
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/employee_db}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:sql}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  data:
+    web:
+      pageable:
+        max-page-size: 100
